@@ -4,8 +4,8 @@
   "R_kgDOJ0Z1Pg": "🤖 AI / ML / Data",
   "R_kgDOIj6G7A": "🤖 AI / ML / Data",
   "R_kgDOJVxJug": "🤖 AI / ML / Data",
-  "_updated": "2026-12-07T18:19:49.204791",
-  "_count": 1437,
+  "_updated": "2026-12-15T00:20:56.568219",
+  "_count": 1438,
   "R_kgDOL0nxgA": "🤖 AI / ML / Data",
   "R_kgDOIygeJg": "🤖 AI / ML / Data",
   "MDEwOlJlcG9zaXRvcnk1MTA4MDUx": "🤖 AI / ML / Data",
@@ -62,7 +62,7 @@
   "MDEwOlJlcG9zaXRvcnkyODQ1NzgyMw==": "🌐 Frontend / Web",
   "MDEwOlJlcG9zaXRvcnkxMDI3MDI1MA==": "🌐 Frontend / Web",
   "MDEwOlJlcG9zaXRvcnk0MTg4MTkwMA==": "🌐 Frontend / Web",
-  "R_kgDOOiiGLw": "🌐 Frontend / Web",
+  "R_kgDOOiiGLw": "🦀 Rust",
   "MDEwOlJlcG9zaXRvcnk3MDEwNzc4Ng==": "🌐 Frontend / Web",
   "MDEwOlJlcG9zaXRvcnkyMzEyODM0NTI=": "🌐 Frontend / Web",
   "MDEwOlJlcG9zaXRvcnk5Mzg0MjY3": "🌐 Frontend / Web",
@@ -317,7 +317,7 @@
   "MDEwOlJlcG9zaXRvcnk0MzE3NTQzMg==": "🐍 Python",
   "MDEwOlJlcG9zaXRvcnkzOTU5Mzk0": "🐍 Python",
   "R_kgDOIVIujQ": "🐍 Python",
-  "MDEwOlJlcG9zaXRvcnkxODg2NzM5NTA=": "🤖 AI / ML / Data",
+  "MDEwOlJlcG9zaXRvcnkxODg2NzM5NTA=": "🛠️ DevOps / Infra",
   "MDEwOlJlcG9zaXRvcnkxMDE3NDUx": "🐍 Python",
   "MDEwOlJlcG9zaXRvcnk0Mzg3NzU1OA==": "🐍 Python",
   "MDEwOlJlcG9zaXRvcnk3Njc5NzE2": "🐍 Python",
@@ -1437,5 +1437,6 @@
   "MDEwOlJlcG9zaXRvcnk2NzUwODQyOA==": "🌐 Frontend / Web",
   "R_kgDOR2LJVg": "🤖 AI / ML / Data",
   "R_kgDOJpztng": "🐍 Python",
-  "R_kgDOIpEQ_Q": "🐹 Go"
+  "R_kgDOIpEQ_Q": "🐹 Go",
+  "R_kgDOGyjU4Q": "🐍 Python"
 }
